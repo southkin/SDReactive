@@ -1,0 +1,15 @@
+{
+  "originHash" : "3b65690da3037b98f6d03d85eaf4c2bbd859238d9a659b3d8d6cdc484745b36d",
+  "pins" : [
+    {
+      "identity" : "cansubscribe",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/southkin/CanSubscribe.git",
+      "state" : {
+        "revision" : "06419d3bbbe2f56a43377df7acbc64cc7f52dbda",
+        "version" : "2.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
